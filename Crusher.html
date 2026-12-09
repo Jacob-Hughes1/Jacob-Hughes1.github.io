@@ -19,20 +19,20 @@
 
 				<!-- Logo -->
 				<h1><a href="index.html">Jacob Hughes</a></h1>
-				<h2><a href="index.html">Games Designer and Progammer</a></h2>
+				<h2><a href="index.html">Technical Designer</a></h2>
 
 				<!-- Nav -->
 				<nav id="nav">
 					<ul>
-						<li><a href="index.html">Home</a></li>
-						<li class="current">
+						<li class="current"><a href="index.html">Home</a></li>
+						<li>
 							<a href="#">Games</a>
 							<ul>
 								<li><a href="FlickAndFetch.html">Flick & Fetch</a></li>
 								<li><a href="CorruptedCrystalCaverns.html">Corrupted Crystal Caverns</a></li>
 								<li><a href="BreakfastOnIce.html">Breakfast On Ice</a></li>
+								<li><a href="Crusher.html">Crusher</a></li>
 								<li><a href="ShotgunMaster.html">Shotgun Master</a></li>
-								<li><a href="TideAndSeek.html">Tide And Seek</a></li>
 								<li><a href="Yoterad2.html">Yoterad 2: It's About Time</a></li>
 								<li><a href="PlanetOtune.html">Planet Otune</a></li>
 							</ul>
@@ -49,7 +49,6 @@
 						<li><a href="aboutme.html">About Me</a></li>
 					</ul>
 				</nav>
-
 			</section>
 
 			<!-- Main -->
@@ -59,7 +58,7 @@
 
 					<header class="major">
 						<h2>Crusher</h2>
-						<p>Team Fortress 2 - Hammer Engine</p>
+						<p>Team Fortress 2 - Hammer Engine - Solo Project</p>
 						<p>Level Design</p>
 					</header>
 
@@ -80,8 +79,9 @@
 								Work on this project consisted of design work and implementation within the hammer engine, with a testing and iteration process followed to improve often.
 							</p>
 							<footer>
-								<a href="https://open.substack.com/pub/jacobhughesmakesgames/p/flick-and-fetch-development-log?r=8frrhz&utm_campaign=post&utm_medium=web<" class="button alt" target="_blank">Development Log</a>
 								<a href="https://jacob-hughes1.github.io/CrusherLDD.htm" class="button alt" target="_blank">Level Design Document</a>
+								<a href="https://open.substack.com/pub/jacobhughesmakesgames/p/flick-and-fetch-development-log?r=8frrhz&utm_campaign=post&utm_medium=web<" class="button alt" target="_blank">Development Log</a>
+								<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3823452544" class="button alt" target="_blank">Steam Workshop Download</a>
 							</footer>
 						</article>
 						<div class="col-12">
@@ -93,49 +93,40 @@
 									<div class="col-6 col-12-small">
 										<section class="box">
 											<video style="height: 100%; width: 100%; object-fit: contain" autoplay="" muted="" loop="">
-												<source src="videos/FnF/MuseumFillingShowcase.mp4" type="video/mp4">
+												<source src="videos/Crusher/crushervid.mp4" type="video/mp4">
 												Your browser does not support the video tag.
 											</video>
 											<header>
 												<h3>Crusher Hazard</h3>
 											</header>
-											<p>The player brings fossils back from their expeditions, which can then be used to unlock museum plaques and showcase the fossil that they have found in their own personal space.<br><br></p>
+											<p>In the centre of the map is a large crusher, which dynamically cuts off sections of the capture point and opens new routes for the area above, while providing a dangerous hazard to create exciting gameplay.<br><br></p>
 										</section>
 									</div>
 									<div class="col-6 col-12-small">
 										<section class="box">
-											<video style="height: 100%; width: 100%; object-fit: contain" autoplay="" muted="" loop="">
-												<source src="videos/FnF/MinigameShowcase.mp4" type="video/mp4">
-												Your browser does not support the video tag.
-											</video>
+											<img style="height: 100%; width: 100%; object-fit: contain" src="images/Crusher/spawnbuffer.jpg"/>
 											<header>
 												<h3>Spawn Buffer</h3>
 											</header>
-											<p>The player must be careful with their brushing speed and power, if they go too fast then the fossil will break and the minigame will fail.<br>This ties in directly with the games limited time per run to force the player to prioritise where their time is best used.</p>
+											<p>A Spawn Buffer is used to create a divide between the intended combat zone and the player spawn area, while also working as a preventative measure for spawn camping. This is due to the lack of recources within, making it hard for enemy players to survive in this zone.</p>
 										</section>
 									</div>
 									<div class="col-6 col-12-small">
 										<section class="box">
-											<video style="height: 100%; width: 100%; object-fit: contain" autoplay="" muted="" loop="">
-												<source src="videos/FnF/LevelShowcase.mp4" type="video/mp4">
-												Your browser does not support the video tag.
-											</video>
+											<img style="height: 100%; width: 100%; object-fit: contain" src="images/Crusher/lanestructure.jpg"/>
 											<header>
 												<h3>Lane Structure</h3>
 											</header>
-											<p>Each level consists of randomly connected level chunks, this ensures that each time the player goes into the cave it feels different.<br>To ensure that the player doesn't get lost, there are lanterns placed around the level which light up as you go past.<br></p>
+											<p>The level uses a 3 lane structure, each is tailored to a different style of play: Close Range, Long Range and Mid Range. This ensures that players all have a position in the map that allows for them to play out their character fantasy and play the way that they wish.<br></p>
 										</section>
 									</div>
 									<div class="col-6 col-12-small">
 										<section class="box">
-											<video style="height: 100%; width: 100%; object-fit: contain" autoplay="" muted="" loop="">
-												<source src="videos/FnF/HazardsShowcase.mp4" type="video/mp4">
-												Your browser does not support the video tag.
-											</video>
+											<img style="height: 100%; width: 100%; object-fit: contain" src="images/Crusher/affordance.jpg" />
 											<header>
-												<h3>Resource Placements</h3>
+												<h3>Visual Affordance</h3>
 											</header>
-											<p>Hazards such as Stalactites, Geysers and Mushrooms with different effects can be found around the level.<br>Hazards do not hurt the player, instead they all aim to disrupt and slow the player down, eating into their limited time they have in the cave.</p>
+											<p>Visuals are used to create affordance for players within the map, such as signs that point players to key locations within the map. The map also utilises flashing red lights to warn players when the crusher is about to move, which works to reduce player frustration.</p>
 										</section>
 									</div>
 								</div>
